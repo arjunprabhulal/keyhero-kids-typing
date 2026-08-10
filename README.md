@@ -4,6 +4,8 @@ A typing practice app I built for my kids. KeyHero turns keyboard practice into 
 
 Built with a single one-shot prompt in [Google AI Studio](https://aistudio.google.com/).
 
+**Try it live:** [keyhero-kids-typing.vercel.app](https://keyhero-kids-typing.vercel.app)
+
 ![KeyHero demo](assets/kids-typing-app.gif)
 
 ## Features
