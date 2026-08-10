@@ -6,7 +6,7 @@ Built with a single one-shot prompt in [Google AI Studio](https://aistudio.googl
 
 **Try it live:** [type-fast.space](https://www.type-fast.space)
 
-![TypeFast demo](assets/kids-typing-app.gif)
+![TypeFast demo](assets/typefast-demo.gif)
 
 ## Features
 
