@@ -359,7 +359,7 @@ export const LESSONS: Lesson[] = [
     "category": "top_row",
     "difficulty": "Hard",
     "icon": "\ud83d\udd22",
-    "text": "12345 67890 !@#$% ^&*() Type 100% correctly to unlock gold rewards! #KeyHero #Typing100"
+    "text": "12345 67890 !@#$% ^&*() Type 100% correctly to unlock gold rewards! #TypeFast #Typing100"
   },
   {
     "id": "top_11",
@@ -1775,7 +1775,7 @@ export const LESSONS: Lesson[] = [
     "category": "math_code",
     "difficulty": "Hard",
     "icon": "\u26a1",
-    "text": "<button onClick={startRace}>Ready, Set, Type!</button> { accuracy: 100, starRating: 5 } #KeyHero #TypingSuperstar"
+    "text": "<button onClick={startRace}>Ready, Set, Type!</button> { accuracy: 100, starRating: 5 } #TypeFast #TypingSuperstar"
   },
   {
     "id": "math_3",

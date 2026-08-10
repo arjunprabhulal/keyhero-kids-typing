@@ -61,7 +61,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({
           </div>
 
           <span className="uppercase tracking-widest text-xs font-bold text-amber-400">
-            Official KeyHero Award
+            Official TypeFast Award
           </span>
 
           <h1 className="text-3xl md:text-5xl font-black font-serif bg-gradient-to-r from-amber-200 via-amber-400 to-yellow-300 bg-clip-text text-transparent my-2">
@@ -76,7 +76,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({
           </div>
 
           <p className="text-sm md:text-base text-slate-300 max-w-lg leading-relaxed">
-            has successfully mastered the keyboard and achieved extraordinary typing speed and accuracy in the KeyHero Challenge!
+            has successfully mastered the keyboard and achieved extraordinary typing speed and accuracy in the TypeFast Challenge!
           </p>
 
           {/* Certificate Stats Bar */}
@@ -102,7 +102,7 @@ export const CertificateModal: React.FC<CertificateModalProps> = ({
               <div>Date Awarded</div>
             </div>
             <div className="text-right">
-              <div className="font-serif italic font-bold text-amber-300 text-sm">KeyHero Typing Master ⌨️</div>
+              <div className="font-serif italic font-bold text-amber-300 text-sm">TypeFast Typing Master ⌨️</div>
               <div>Authorized Badge</div>
             </div>
           </div>

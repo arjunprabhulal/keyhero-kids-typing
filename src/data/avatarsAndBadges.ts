@@ -111,7 +111,7 @@ export const BADGES: Badge[] = [
   {
     id: 'first_key',
     title: 'First Key Press',
-    description: 'Press your very first key on KeyHero!',
+    description: 'Press your very first key on TypeFast!',
     icon: '🎯',
     requirement: 'Start any typing session',
     unlocked: false,

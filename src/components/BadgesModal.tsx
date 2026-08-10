@@ -33,7 +33,7 @@ export const BadgesModal: React.FC<BadgesModalProps> = ({
             <span className="text-3xl">🎖️</span>
             <div>
               <h2 className="text-2xl font-black bg-gradient-to-r from-purple-300 to-pink-400 bg-clip-text text-transparent">
-                KeyHero Badges & Trophies
+                TypeFast Badges & Trophies
               </h2>
               <p className="text-xs text-slate-400">
                 Unlocked <span className="text-amber-400 font-bold">{unlockedCount}</span> of {badges.length} achievements

@@ -1,5 +1,5 @@
 {
-  "name": "KeyHero Kids Typing",
+  "name": "TypeFast Kids Typing",
   "description": "Fun kids mechanical keyboard typing app with custom sound profiles, 1/2/3/5 min timer challenges, visual finger guides, avatars, and leaderboards.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

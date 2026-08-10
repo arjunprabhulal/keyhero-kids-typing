@@ -41,7 +41,7 @@ export const Leaderboard: React.FC<LeaderboardProps> = ({
             <span className="text-3xl">🏆</span>
             <div>
               <h2 className="text-2xl font-black bg-gradient-to-r from-amber-300 to-yellow-400 bg-clip-text text-transparent">
-                KeyHero Hall of Fame
+                TypeFast Hall of Fame
               </h2>
               <p className="text-xs text-slate-400">Top kid typing speed records!</p>
             </div>
@@ -83,7 +83,7 @@ export const Leaderboard: React.FC<LeaderboardProps> = ({
             <div className="py-12 text-center text-slate-400">
               <span className="text-4xl block mb-2">🚀</span>
               <p className="font-semibold text-sm">No scores recorded for {selectedTimer / 60} min challenge yet!</p>
-              <p className="text-xs opacity-75 mt-1">Be the very first KeyHero to set a record!</p>
+              <p className="text-xs opacity-75 mt-1">Be the very first TypeFast to set a record!</p>
             </div>
           ) : (
             filteredEntries.map((entry, idx) => {

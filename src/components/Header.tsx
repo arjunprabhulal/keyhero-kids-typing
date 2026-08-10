@@ -75,7 +75,7 @@ export const Header: React.FC<HeaderProps> = ({
                     ? 'text-[#DB2777]'
                     : `bg-gradient-to-r ${activeTheme.accentColor} bg-clip-text text-transparent`
               }`}>
-                KeyHero
+                TypeFast
               </h1>
               <span className={`px-2.5 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-widest ${
                 isLight

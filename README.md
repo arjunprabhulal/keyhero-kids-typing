@@ -1,12 +1,12 @@
-# KeyHero: Kids Edition
+# TypeFast: Kids Edition
 
-A typing practice app I built for my kids. KeyHero turns keyboard practice into a game, with themed lessons, live stats, and small rewards that keep young learners engaged.
+A typing practice app I built for my kids. TypeFast turns keyboard practice into a game, with themed lessons, live stats, and small rewards that keep young learners engaged.
 
 Built with a single one-shot prompt in [Google AI Studio](https://aistudio.google.com/).
 
-**Try it live:** [keyhero-kids-typing.vercel.app](https://keyhero-kids-typing.vercel.app)
+**Try it live:** [type-fast.space](https://www.type-fast.space)
 
-![KeyHero demo](assets/kids-typing-app.gif)
+![TypeFast demo](assets/kids-typing-app.gif)
 
 ## Features
 

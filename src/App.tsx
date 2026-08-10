@@ -28,15 +28,15 @@ import { ProfileModal } from './components/ProfileModal';
 export default function App() {
   // 1. Theme State
   const [currentTheme, setCurrentTheme] = useState<ThemeId>(() => {
-    return (localStorage.getItem('keyhero_theme') as ThemeId) || 'artistic';
+    return (localStorage.getItem('typefast_theme') as ThemeId) || 'artistic';
   });
 
   // 2. User Profile State
   const [userName, setUserName] = useState<string>(() => {
-    return localStorage.getItem('keyhero_username') || 'Super Typer';
+    return localStorage.getItem('typefast_username') || 'Super Typer';
   });
   const [userAvatar, setUserAvatar] = useState<Avatar>(() => {
-    const savedAvId = localStorage.getItem('keyhero_avatar_id');
+    const savedAvId = localStorage.getItem('typefast_avatar_id');
     return AVATARS.find((a) => a.id === savedAvId) || AVATARS[0];
   });
 
@@ -93,12 +93,12 @@ export default function App() {
 
   // 6. Badges & Leaderboard State
   const [badges, setBadges] = useState<Badge[]>(() => {
-    const saved = localStorage.getItem('keyhero_badges');
+    const saved = localStorage.getItem('typefast_badges');
     return saved ? JSON.parse(saved) : BADGES;
   });
 
   const [leaderboard, setLeaderboard] = useState<LeaderboardEntry[]>(() => {
-    const saved = localStorage.getItem('keyhero_leaderboard');
+    const saved = localStorage.getItem('typefast_leaderboard');
     return saved ? JSON.parse(saved) : INITIAL_LEADERBOARD;
   });
 
@@ -117,20 +117,20 @@ export default function App() {
 
   // Save changes to localStorage
   useEffect(() => {
-    localStorage.setItem('keyhero_theme', currentTheme);
+    localStorage.setItem('typefast_theme', currentTheme);
   }, [currentTheme]);
 
   useEffect(() => {
-    localStorage.setItem('keyhero_username', userName);
-    localStorage.setItem('keyhero_avatar_id', userAvatar.id);
+    localStorage.setItem('typefast_username', userName);
+    localStorage.setItem('typefast_avatar_id', userAvatar.id);
   }, [userName, userAvatar]);
 
   useEffect(() => {
-    localStorage.setItem('keyhero_badges', JSON.stringify(badges));
+    localStorage.setItem('typefast_badges', JSON.stringify(badges));
   }, [badges]);
 
   useEffect(() => {
-    localStorage.setItem('keyhero_leaderboard', JSON.stringify(leaderboard));
+    localStorage.setItem('typefast_leaderboard', JSON.stringify(leaderboard));
   }, [leaderboard]);
 
   // Handler when user switches audio profile

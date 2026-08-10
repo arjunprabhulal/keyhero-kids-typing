@@ -26,7 +26,7 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({
   if (!isOpen) return null;
 
   const handleSave = () => {
-    const trimmed = nameInput.trim() || 'KeyHero Kid';
+    const trimmed = nameInput.trim() || 'TypeFast Kid';
     onSave(trimmed, selectedAvatar);
     onClose();
   };
@@ -54,7 +54,7 @@ export const ProfileModal: React.FC<ProfileModalProps> = ({
 
         {/* Player Name Input */}
         <div className="flex flex-col gap-1.5">
-          <label className="text-xs font-semibold text-slate-300">Your KeyHero Name:</label>
+          <label className="text-xs font-semibold text-slate-300">Your TypeFast Name:</label>
           <input
             type="text"
             maxLength={18}
